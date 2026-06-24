@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Este estilo se aplica específicamente a la biografía */
+        #biografia {
+            background-color: #e3faf2; /* Color verde menta claro */
+            border-left: 5px solid #2ecc71;
+        }
+        /* Nota de especificidad: En style.css definimos el background-color
+           de #biografia como gris (#f9f9f9). Como ambos unan el selector de ID (#biografia)
+           el navegador aplicará este estilo interno si se lee después, o por el orden de la cascada. */
+    </style>
+</head>
+<body>
+    
+    <header id="encabezado-perfil">
+        <h1>Michael Jordan</h1>
+        <img src="michael-jordan.jpg" alt="Michael Jordan" class="foto-perfil">
+    </header>
+
+    <section id="biografia">
+        <h2>Sobre mí</h2>
+        <p>¡Hola! Mi nombre es Michael Jordan. Soy considerado uno de los mejores jugadores de baloncesto de todos los tiempos. Nací el 17 de febrero de 1963 en Brooklyn, Nueva York, y me destaco en la NBA con los Chicago Bulls, ganando seis campeonatos y cinco premios MVP.</p>
+    </section>
+
+    <footer>
+        <h2>Redes Sociales de Michael Jordan</h2>
+        <ul>
+            <li><a class="enlace-social" href="https://twitter.com/Jumpman23" target="_blank">Twitter (X)</a></li>
+            <li><a class="enlace-social" href="https://www.instagram.com/jumpman23" target="_blank">Instagram</a></li>
+            <li><a class="enlace-social" href="https://www.nike.com/jordan" target="_blank">Jordan Brand</a></li>
+            <li><a class="enlace-social" href="index.html">Volver Arriba</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

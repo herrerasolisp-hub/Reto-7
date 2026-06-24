@@ -1,0 +1,68 @@
+body {
+    font-family: 'Segoe UI',Tahoma, Geneva, Verdana, sans-serif; /*Tipo de letra*/
+    background-color: #f0f2f5; /*Color de fondo*/
+    color: #333333;
+    max-width: 600px; /*Valor abreviado (margin: superior/inferior izquierda/derecha)*/
+    margin: 40px auto; 
+    padding: 20px; /*Valor abreviado (padding en todos lados)*/
+}
+
+#encabezado-perfil {
+    background-color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+.foto-perfil {
+    border-radius: 8px;
+    margin-top: 10px;
+    border: 3px solid #5f1f21;
+}
+#biografia {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+h2 {
+    color: #2c3e50;
+    margin-top: 0;
+    font-size: 1.5em;
+}
+footer {
+    background-color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+/* Quita los puntos negros de la lista y alinea los elementos en fila */
+footer ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.enlace-social {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #d32f2f;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+/* Selector de pseudoclase: Cambia a un rojo más oscuro al pasar el cursor */
+.enlace-social:hover {
+    background-color: #b71c1c;
+}
+.enlace-social[target="_blank"] {
+    font-weight: bold;
+    border: 2px solid #111111;
+}
